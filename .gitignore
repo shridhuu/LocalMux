@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Local app logs
+*.log
+video-info-inspector*.log
+localmux*.log
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local FFmpeg/temp outputs
+*_edited.*
+*_styled.*
+*_chapters.json
+*_chapters.ffmetadata
+.*_chapters.ffmetadata
+.mux_*
+temp_*
+
+# Media files usually should not be committed
+*.mkv
+*.mp4
+*.m4v
+*.mov
+*.avi
+*.webm
+*.flv
+
+# Subtitle/font working folders can be large or release-specific
+sub/
+*.ass
+*.ssa
+*.srt
+*.vtt
+*.sub
+*.ttf
+*.otf
+*.ttc
+
+# Keep project docs/code tracked
+!readme.me
+!app.py
+!.gitignore
